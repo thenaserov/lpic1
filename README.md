@@ -1,1 +1,3 @@
-# lpic1
+# lpic1  
+
+https://linuxopsys.com/bash-scripting-essentials
